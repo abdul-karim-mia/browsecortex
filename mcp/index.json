@@ -1854,6 +1854,16 @@
       "path": "community/heista.json"
     },
     {
+      "id": "health-vietnam",
+      "name": "Health Vietnam",
+      "description": "Evidence-based clinical guides, 13 WHO Asia-Pacific health calculators, and medical directory MCP.",
+      "icon": "https://healthvietnam.com/favicon.ico",
+      "category": "community",
+      "tier": "community",
+      "popularity": 0,
+      "path": "community/health-vietnam.json"
+    },
+    {
       "id": "heyspark",
       "name": "HeySpark",
       "description": "Search and discover local businesses. 30+ categories with verified contact info, hours, and reviews.",
