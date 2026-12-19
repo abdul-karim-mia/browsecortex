@@ -1,0 +1,37 @@
+{
+  "id": "health-vietnam",
+  "name": "Health Vietnam",
+  "icon": "https://healthvietnam.com/favicon.ico",
+  "description": "Evidence-based clinical guides, 13 WHO Asia-Pacific health calculators, and medical directory MCP.",
+  "longDescription": "Read-only zero-auth Remote MCP server for Health Vietnam: search bilingual medical guides, inspect clinical knowledge graphs, run 13 stateless WHO Asia-Pacific clinical and nutrition calculators, and query healthcare directories across Vietnam. Informational only (non-diagnostic; avoid sending identifiable PHI).",
+  "category": "community",
+  "tier": "community",
+  "version": "1.0.0",
+  "author": "healthvietnam",
+  "submittedBy": "pluginmd",
+  "url": "https://healthvietnam.com/mcp",
+  "transport": "streamable_http",
+  "docsUrl": "https://github.com/healthvietnam/healthvietnam.com",
+  "auth": "none",
+  "authFallback": null,
+  "tools": [
+    "search_medical_guides",
+    "get_medical_knowledge_graph",
+    "search_medical_hubs",
+    "list_health_topics",
+    "recommend_clinical_tools",
+    "calculate_health_metric",
+    "get_clinical_methodology",
+    "get_health_quiz_methodology",
+    "calculate_vn_salary_benefits",
+    "search_medical_directory",
+    "search_healthcare_jobs",
+    "get_career_knowledge_graph"
+  ],
+  "examplePrompts": [
+    "Search medical guides for diabetes nutrition and HbA1c targets",
+    "Calculate WHO Asia-Pacific BMI and waist-to-height ratio",
+    "Look up the clinical methodology for the creatinine clearance calculator",
+    "Find accredited hospitals in Ho Chi Minh City"
+  ]
+}
